@@ -3,7 +3,7 @@
 ```java
 @Autowired
 private AccessTokenService accessTokenService;
-public void getAccessToken() throws Exception {
+public void getAccessToken() {
     AccessToken accessToken = accessTokenService.getAccessToken();
 }
 ```
