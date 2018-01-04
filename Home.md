@@ -1,6 +1,6 @@
 ## 目录
 
-- 获取 AccessToken
+- [获取 AccessToken](https://github.com/heyuxian/weixin-sdk/wiki/%E8%8E%B7%E5%8F%96-AccessToken)
 - 消息管理
   - 接收普通消息
   - 接收事件推送
