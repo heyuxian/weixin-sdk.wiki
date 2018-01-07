@@ -1,4 +1,4 @@
-系统中所有接口都是自动获取 AccessToken，不需要用户提供，如果用户需要手动获取，请参考以下代码： 
+如果用户需要获取 AccessToken，请参考以下代码： 
 
 ```java
 @Autowired
